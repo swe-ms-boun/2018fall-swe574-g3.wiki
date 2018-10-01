@@ -4,7 +4,7 @@
 | --- | --- | --- |---|---|---|
 | Nihal Er | 01.10.2018 | There were street fountains before on Beyazıt, Sultanahmet. They were used to drink from that water.. | Stroy, Location, | Gender: Female, Age:44, Citizenship: TR||
 | Anıl Gür | 01.10.2018 | Dersane çıkışı Mert ile Bakırköy Meydan’da oturup kaykay yapan çocukları izlerdik. | Time, Person, Place, Objects | Gender: Male, Age:26 |#childhood|
-| Yankı İnsel | 01.10.2018 |Üniversite okuduğum zamanlar Kadıköy İskelesi'nde insanlar vapurdan inerken denize düşerlerdi. El birliğiyle çıkarırdık | Time, Person, Place | Name: Selim, Gender: Male, Age:70 |#eskidenIstanbul|
-| Yankı İnsel | 01.10.2018 |Eskiden Kadıköy bahçeli tek/iki katlı evlerden oluşurdu. Kuzenim bize beyaz çarşaf giydirirdi. Sokakta hayalet gibi dolaşırdık. | Time, Person, Place, Photo| Name: Selim, Gender: Male, Age:70 |#eskidenIstanbul|
+| Yankı İnsel | 01.10.2018 |Üniversite okuduğum zamanlar Kadıköy İskelesi'nde insanlar vapurdan inerken denize düşerlerdi. El birliğiyle çıkarırdık | Time, Person, Place | Gender: Male, Age:70 |#eskidenIstanbul|
+| Yankı İnsel | 01.10.2018 |Eskiden Kadıköy bahçeli tek/iki katlı evlerden oluşurdu. Kuzenim bize beyaz çarşaf giydirirdi. Sokakta hayalet gibi dolaşırdık. | Time, Person, Place, Photo| Gender: Male, Age:70 |#eskidenIstanbul|
 ||||||
 ||||||
