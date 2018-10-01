@@ -6,5 +6,6 @@
 | Anıl Gür | 01.10.2018 | Dersane çıkışı Mert ile Bakırköy Meydan’da oturup kaykay yapan çocukları izlerdik. | Time, Person, Place, Objects | Gender: Male, Age:26 |#childhood|
 | Yankı İnsel | 01.10.2018 |Üniversite okuduğum zamanlar Kadıköy İskelesi'nde insanlar vapurdan inerken denize düşerlerdi. El birliğiyle çıkarırdık | Time, Person, Place | Name: Selim İnsel, Gender: Male, Age:70 |#eskidenIstanbul|
 | Yankı İnsel | 01.10.2018 |Eskiden Kadıköy bahçeli tek/iki katlı evlerden oluşurdu. Kuzenim bize beyaz çarşaf giydirirdi. Sokakta hayalet gibi dolaşırdık. | Time, Person, Place, Photo| Name: Selim İnsel, Gender: Male, Age:70 |#eskidenIstanbul|
+https://mail.google.com/mail/u/0/#inbox/FMfcgxvzKtPkWDMXGqBgWSclcxbNwWxM?projector=1
 ||||||
 ||||||
