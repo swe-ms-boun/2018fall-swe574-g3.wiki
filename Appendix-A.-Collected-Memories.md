@@ -1,11 +1,8 @@
 ### Data
 ***
-| Collected By | Creation Date | Memory Details |Additional Notes|
+| Collected By | Creation Date | Story Details |Attributes|Additional Notes|
 | --- | --- | --- |---|
-| Nihal Er | 01.10.2018 |  |xxx |
-|||||
-|||||
-|||||
-|||||
-|||||
-|||||
+| Nihal Er | 01.10.2018 | There were street fountains before on Beyazıt, Sultanahmet. They were used to drink from that water.. | Stroy, Location, | |
+||||||
+||||||
+||||||
