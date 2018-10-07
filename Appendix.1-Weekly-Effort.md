@@ -1,4 +1,4 @@
-### Weekly Effort
+### Weekly Effort - Week 1 (24-30 Sept)
 ***
 | Week | Date | Whose Effort | Type of Work | Task | Duration (hr)|
 | --- | --- | --- |---|---|---|
