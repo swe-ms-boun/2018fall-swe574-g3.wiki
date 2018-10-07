@@ -1,11 +1,7 @@
 
-### **Welcome to the "Timeless Times" wiki!**
-
+### **The Beaver**<br/>
+_back-to-back_
 
 ***
 
-
-<a href="https://ibb.co/d5AKKK"><img src="https://preview.ibb.co/mfQ8De/Logo_png.png" alt="Logo_png" border="0"></a>
-
-
-
+[![58457b9e7bd806432f9bee36.png](https://i.postimg.cc/T3QWGfzF/58457b9e7bd806432f9bee36.png)](https://postimg.cc/hXzG1WP1)
