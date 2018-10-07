@@ -1,1 +1,3 @@
-<a href="https://www.photospng.com/icons-logos-emojis/15245-app-beaver-adsy-photos-png" title="App Beaver Adsy PNG" target="_blank"><img src="https://www.photospng.com/thumbs/app-beaver-adsy-icon.png"  alt="App Beaver Adsy" /><br />App Beaver Adsy PNG</a> 
+<img src="https://www.photospng.com/thumbs/app-beaver-adsy-icon.png"  alt="App Beaver Adsy" /> 
+<br />App Beaver Adsy PNG</a>
+<br />App Beaver Adsy PNG</a>
