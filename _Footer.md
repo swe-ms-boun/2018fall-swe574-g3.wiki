@@ -1,1 +1,2 @@
-_A property of 2018 Fall Term SWE 574 - Group 3 Members._
+_99 little bugs in the code.
+Take one down and patch it up._
