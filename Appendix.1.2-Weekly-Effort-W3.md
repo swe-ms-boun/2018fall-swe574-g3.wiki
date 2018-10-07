@@ -6,3 +6,4 @@
 | Week 2 (01-07 Sept) | 06.10.2018 | Nihal Er | Project Management | Activated and designed ZenHub app in github |1|
 | Week 2 (01-07 Sept) | 07.10.2018 | Nihal Er | Project Management | Created Milestones, Issues and assigned it to the people | 2|
 | Week 2 (01-07 Sept) | 07.10.2018 | Nihal Er | Planning Phase | Prepare the Project Plan |3|
+| Week 2 (01-07 Sept) | 07.10.2018 | Nihal Er | Project Management | Created Epics (Issue Layer) on ZenHub |2|
