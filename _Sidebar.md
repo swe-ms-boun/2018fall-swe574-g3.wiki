@@ -9,8 +9,7 @@
 [[Design Phase|4. Design Phase]]</a><br />
 [[Implementation Phase|5. Implementation Phase]]</a><br />
 [[Testing Phase|6. Testing Phase]]</a><br />
-[[Deployment|7. Deployment]]</a><br />
-[[Maintenance|8. Maintenance]]</a><br />
+[[Deployment & Maintenance|7. Deployment & Maintenance]]</a><br />
 [[Documentation|9. Documentation]]</a><br />
 [[Appendix|Appendix]]</a><br />
 
