@@ -6,8 +6,8 @@
 [[Table of Contents|1. Table of Contents]]</a><br />
 [[Preparation Phase|2. Preparation Phase]]</a><br />
 [[Planning Phase|3. Planning Phase]]</a><br />
-[[Exploration Phase|4. Design Phase]]</a><br />
-[[Realization Phase|5. Implementation Phase]]</a><br />
+[[Design Phase|4. Design Phase]]</a><br />
+[[Implementation Phase|5. Implementation Phase]]</a><br />
 [[Testing Phase|6. Testing Phase]]</a><br />
 [[Go-Live Phase|7. Go-Live Phase]]</a><br />
 [[Go-Live Support Phase|8. Go-Live Support]]</a><br />
