@@ -1,1 +1,1 @@
-##### The only programming joke i know is your code!
+##### “Life can only be understood backwards, but it must be lived forwards.” – Søren Kierkegaard
