@@ -3,7 +3,7 @@
 ###### _“Life can only be understood backwards, but it must be lived forwards.” – Søren Kierkegaard_ <br /><br />
 
 [[Home|Home]]</a><br />
-[[Project Phases and Milestones|1. Project Phases and Milestones]]</a><br />
+[[Table of Contents|1. Table of Contents]]</a><br />
 [[Preparation Phase|2. Preparation Phase]]</a><br />
 [[Planning Phase|3. Planning Phase]]</a><br />
 [[Design Phase|4. Design Phase]]</a><br />
