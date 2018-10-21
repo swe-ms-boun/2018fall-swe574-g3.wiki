@@ -1,6 +1,6 @@
 <img src="https://www.photospng.com/thumbs/app-beaver-adsy-icon.png"  alt="App Beaver Adsy" /> <br />
 ### The Beaver
-###### _back-to-back_ <br /><br />
+###### _“Life can only be understood backwards, but it must be lived forwards.” – Søren Kierkegaard_ <br /><br />
 
 [[Home|Home]]</a><br />
 [[Project Phases and Milestones|1. Project Phases and Milestones]]</a><br />
