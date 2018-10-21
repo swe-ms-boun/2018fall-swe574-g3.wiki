@@ -2,7 +2,9 @@
 ***
 | Week | Date | Whose Effort | Type of Work | Task | Duration (hr)|
 | --- | --- | --- |---|---|---|
-| Week 4 (15-21 Oct) | 06.10.2018 | Nihal Er, Koray Özgürbüz | Documentation | Created Wiki Structure |4|
-| Week 4 (15-21 Oct) | 07.10.2018 | Nihal Er, Koray Özgürbüz | Project Management | Created Milestones, Issues and assigned it to the people | 2|
-| Week 4 (15-21 Oct) | 07.10.2018 | All | Planning Phase | Prepare the Project Plan |3|
+| Week 4 (15-21 Oct) | 15.10.2018 | All | Project Management | Brainstorming, Created Milestones, Issues and assigned it to the people |1|
 | Week 4 (15-21 Oct) | All week | All | Preparation Phase | Research for the Annotation |4|
+| Week 4 (15-21 Oct) | 20.10.2018 | Nihal | Planning Phase | Update the Project Plan |2|
+| Week 4 (15-21 Oct) | 20.10.2018 | Nihal | Planning Phase | Update wiki page |2|
+| Week 4 (15-21 Oct) | 21.10.2018 | Nihal | Planning Phase | Create User Stories, and Use Case Scenarios |5|
+| Week 4 (15-21 Oct) | 21.10.2018 | Nihal | Planning Phase | Create Draft Mockup |2|
