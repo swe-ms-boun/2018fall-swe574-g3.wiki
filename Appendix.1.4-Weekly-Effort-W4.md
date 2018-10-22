@@ -3,8 +3,13 @@
 | Week | Date | Whose Effort | Type of Work | Task | Duration (hr)|
 | --- | --- | --- |---|---|---|
 | Week 4 (15-21 Oct) | 15.10.2018 | All | Project Management | Brainstorming, Created Milestones, Issues and assigned it to the people |1|
-| Week 4 (15-21 Oct) | All week | All | Preparation Phase | Research for the Annotation |6|
-| Week 4 (15-21 Oct) | 20.10.2018 | Nihal | Planning Phase | Update the Project Plan |2|
-| Week 4 (15-21 Oct) | 20.10.2018 | Nihal | Planning Phase | Update wiki page |2|
-| Week 4 (15-21 Oct) | 21.10.2018 | Nihal | Planning Phase | Create User Stories, and Use Case Scenarios |5|
-| Week 4 (15-21 Oct) | 21.10.2018 | Nihal | Planning Phase | Create Draft Mockup |2|
+| Week 4 (15-21 Oct) | All week | All | Design | Research for the Annotation |6|
+| Week 4 (15-21 Oct) | 20.10.2018 | Nihal | Design | Update the Project Plan |2|
+| Week 4 (15-21 Oct) | 20.10.2018 | Nihal | Design | Update wiki page |2|
+| Week 4 (15-21 Oct) | 21.10.2018 | Nihal | Design | Create User Stories, and Use Case Scenarios |5|
+| Week 4 (15-21 Oct) | 21.10.2018 | Nihal | Design | Create Draft Mockup |2|
+| Week 4 (15-21 Oct) | 21.10.2018 | Anıl | Design | Create Show Feed Activity Diagram |2|
+| Week 4 (15-21 Oct) | 21.10.2018 | Anıl | Design | Create Show Location Based Posts Activity Diagram |2|
+| Week 4 (15-21 Oct) | 21.10.2018 | Anıl | Design | Create Registered User Use Case Diagram |2|
+
+
