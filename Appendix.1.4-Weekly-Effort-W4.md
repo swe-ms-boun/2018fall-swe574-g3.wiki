@@ -16,6 +16,8 @@
 | Week 4 (15-21 Oct) | 21.10.2018 | Fırat | Design | Post Class Diagram |1|
 | Week 4 (15-21 Oct) | 21.10.2018 | Fırat | Design | Post Sequence Diagram |1|
 | Week 4 (15-21 Oct) | 21.10.2018 | All | Issue Handling | Github Upload Issues |1|
+| Week 4 (15-21 Oct) | 21.10.2018 | Yankı | Issue Handling | Annotation Class Diagram |3|
+| Week 4 (15-21 Oct) | 21.10.2018 | Yankı | Issue Handling | Annotation Sequence Diagram |3|
 
 
 
